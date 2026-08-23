@@ -153,7 +153,7 @@ Projetos que fizeram parte da minha evolução no desenvolvimento de software.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=4ADE80&text_color=BBF7D0&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=react&hide_border=true&count_private=true" width="48%" />
 
 </div>
 
