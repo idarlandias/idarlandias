@@ -153,7 +153,9 @@ Projetos que fizeram parte da minha evolução no desenvolvimento de software.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=react&hide_border=true&count_private=true" width="48%" />
+<img src="https://img.shields.io/github/followers/idarlandias?style=for-the-badge&labelColor=0D1117&color=22C55E&logo=github" />
+<img src="https://img.shields.io/github/stars/idarlandias?style=for-the-badge&labelColor=0D1117&color=4ADE80&logo=github" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fidarlandias&label=PUBLIC%20REPOS&query=public_repos&style=for-the-badge&labelColor=0D1117&color=86EFAC&logo=github" />
 
 </div>
 
