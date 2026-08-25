@@ -167,11 +167,10 @@ Projetos que fizeram parte da minha evolução no desenvolvimento de software.
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=idarlandias&theme=dark&hide_border=true&background=0D1117&ring=22C55E&fire=4ADE80&currStreakLabel=BBF7D0&sideLabels=BBF7D0&dates=BBF7D0" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=idarlandias&bg_color=0D1117&color=22C55E&line=4ADE80&point=86EFAC&area=true&hide_border=true" />
+<img
+  height="180em"
+  src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=4ADE80&text_color=BBF7D0"
+/>
 
 <br/><br/>
 
