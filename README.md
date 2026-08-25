@@ -167,14 +167,15 @@ Projetos que fizeram parte da minha evolução no desenvolvimento de software.
 
 <br/><br/>
 
-<img
-  height="180em"
-  src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=4ADE80&text_color=BBF7D0"
-/>
+<code>COMMITS > BUILDING CONSISTENTLY</code>
 
 <br/><br/>
 
-<code>CONTRIBUTION MATRIX > ACTIVE DEVELOPMENT MODE ✓</code>
+<code>FOCUS > BACKEND • AUTOMATION • AI TOOLS</code>
+
+<br/><br/>
+
+<code>STATUS > ACTIVE DEVELOPMENT MODE ✓</code>
 
 </div>
 
