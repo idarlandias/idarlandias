@@ -64,8 +64,10 @@ Copiloto jurídico com RAG sobre os autos (citação por folhas) e jurisprudênc
 ## `05 // ATIVIDADE`
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=transparent&title_color=22C55E&icon_color=22C55E&text_color=9CA3AF&hide_border=true" height="150" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=idarlandias&theme=transparent&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&hide_border=true" height="150" />
+<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&border_color=22C55E" height="200" />
+</div>
+<div align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=idarlandias&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&border=22C55E&currStreakNum=E5E7EB&sideNums=E5E7EB&sideLabels=E5E7EB&dates=E5E7EB" height="200" />
 </div>
 
 <div align="center">
