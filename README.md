@@ -1,204 +1,81 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=750&lines=Software+Developer;Node.js+%E2%80%A2+Electron+%E2%80%A2+Python;IA+Aplicada+%26+Automa%C3%A7%C3%A3o;Building+BarFlow+OS+%F0%9F%9A%80;Code.+Ship.+Iterate." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=820&lines=Desenvolvedor+Python+%26+IA;Fullstack+SaaS+%E2%80%A2+Google+Cloud;4+SaaS+em+produ%C3%A7%C3%A3o+%E2%80%A2+~9.200+testes;Open+to+Remote+Work+%28Brasil%29" alt="Typing SVG" />
+
+**Criei sozinho 4 SaaS em produção para MEI e pequenos negócios — cerca de 9.200 testes em 1.508 arquivos, deploy 408.**
+
+[LinkedIn](https://www.linkedin.com/in/idarlandias) · [BarFlow](https://usebarflow.com) · [BeautyFlow](https://usebeautyflow.com) · [ConfeiteiraFlow](https://confeiteiraflow.com) · [PousadaFlow](https://usepousadaflow.com)
 
 </div>
 
-## `01 // FLOW_IDENTITY`
+## `01 // QUEM SOU`
 
-```typescript
-const idarlan = {
-  role: "Software Developer",
-  stack: ["Node.js", "JavaScript", "Electron", "Python"],
-  studying: "IA aplicada & Automação",
-  building: "BarFlow OS",
-  focus: ["Backend", "Integrações", "Automação com IA", "Produto"],
-  mindset: "Code. Ship. Iterate."
-};
-```
+Desenvolvedor **Python & IA** e **Fullstack SaaS**, com 10 anos em suporte e infraestrutura de TI e virada recente para desenvolver com IA. Construo produto completo — backend, frontend, integrações, deploy e operação — e subo para o **Google Cloud**.
 
-## `02 // FLOW_STACK`
+- 🏗️ **Flow Ecossistema**: 4 SaaS criados sozinho, em produção, para bares/restaurantes, salões/barbearias, confeiteiras e pousadas
+- 🔐 **AI Security Engineer no Advog.IA** (residência SiDi): guardrails anti-prompt-injection, anonimização de PII (LGPD) e groundedness em RAG jurídico
+- 🎓 Residências tecnológicas: IA (SiDi), IA Aplicada a Ambientes Corporativos (UFC), Web 3.0 (iRede) e Sistemas Embarcados (IFCE)
+- 💼 **Open to Remote Work** — Python/IA e Fullstack/SaaS, remoto no Brasil
+
+## `02 // STACK`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01%20%2F%2F%20RUNTIME_MODULE-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=4ADE80" />
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/Electron-0D1117?style=for-the-badge&logo=electron&logoColor=86EFAC" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/02%20%2F%2F%20AI_MODULE-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/WhatsApp%20API-0D1117?style=for-the-badge&logo=whatsapp&logoColor=4ADE80" />
-<img src="https://img.shields.io/badge/REST%20API-0D1117?style=for-the-badge&logo=swagger&logoColor=86EFAC" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/03%20%2F%2F%20DEV_TOOLKIT-22C55E?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=4ADE80" />
+<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=86EFAC" />
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=BBF7D0" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=22C55E" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4ADE80" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=BBF7D0" />
-<img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=4ADE80" />
-
-<br/><br/>
-
-<code>FLOW SYSTEM > ALL MODULES LOADED ✓</code>
-
-</div>
-
-## `03 // FLOW_TERMINAL`
-
-```bash
-> booting flow system...
-
-[ OK ] Developer profile loaded
-[ OK ] Backend modules loaded
-[ OK ] Automation & AI module loaded
-[ OK ] Client delivery pipeline loaded
-
-ROLE        : Software Developer
-STACK       : Node.js | JavaScript | Electron | Python
-BUILDING    : BarFlow OS
-STUDYING    : IA aplicada & Automação
-MODE        : Focado em produto
-STATUS      : ONLINE
-
-> awaiting next challenge... █
-```
-
-## `04 // BARFLOW_OS`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/FEATURED_PROJECT-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/><br/>
-
-<h3>🍺 BarFlow OS</h3>
-
-<p>
-Sistema de gestão para bares e restaurantes — PDV, cozinha, mesas e delivery,<br/>
-com atendimento via WhatsApp automatizado e emissão de relatórios fiscais (MEI).<br/>
-Em produção, atendendo clientes reais.
-</p>
-
-<br/>
-
+<img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=86EFAC" />
+<img src="https://img.shields.io/badge/Cloud_Run-0D1117?style=for-the-badge&logo=googlecloud&logoColor=22C55E" />
+<img src="https://img.shields.io/badge/Vertex_AI_%2F_Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=4ADE80" />
+<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=86EFAC" />
 <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=22C55E" />
-<img src="https://img.shields.io/badge/Electron-0D1117?style=for-the-badge&logo=electron&logoColor=4ADE80" />
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=86EFAC" />
-<img src="https://img.shields.io/badge/WhatsApp%20Bot-0D1117?style=for-the-badge&logo=whatsapp&logoColor=22C55E" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Ed25519%20Licensing-0D1117?style=for-the-badge&logo=letsencrypt&logoColor=4ADE80" />
-<img src="https://img.shields.io/badge/AES--256--GCM-0D1117?style=for-the-badge&logo=openssl&logoColor=86EFAC" />
-
-<br/><br/>
-
-<a href="https://github.com/idarlandias/barflow-os">
-  <img src="https://img.shields.io/badge/OPEN_REPOSITORY-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-</a>
-
-<br/><br/>
-
-<code>PROJECT STATUS > ACTIVE DEVELOPMENT ✓</code>
+<img src="https://img.shields.io/badge/WhatsApp_API-0D1117?style=for-the-badge&logo=whatsapp&logoColor=4ADE80" />
 
 </div>
 
-## `05 // PROJECT_ARCHIVE`
+**IA aplicada:** LLMs, RAG, LangChain, agentes e automação, guardrails de segurança, anonimização de PII (LGPD), Claude Code.
+**Integrações:** WhatsApp Business API, Instagram, iFood, Booking e Airbnb (sincronização de calendários), Pix.
+
+## `03 // PRODUTOS EM PRODUÇÃO`
+
+<table>
+<tr>
+<td width="50%"><a href="https://usebarflow.com"><img src="assets/barflow.png" alt="BarFlow — tela real" width="100%"/></a><br/><b>🍺 BarFlow</b> — bares e restaurantes<br/>PDV, mesas, cozinha, delivery e atendimento no WhatsApp</td>
+<td width="50%"><a href="https://usebeautyflow.com"><img src="assets/beautyflow.png" alt="BeautyFlow — tela real" width="100%"/></a><br/><b>💈 BeautyFlow</b> — salões e barbearias<br/>Agenda online, lembretes no WhatsApp e gestão completa</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://confeiteiraflow.com"><img src="assets/confeiteiraflow.png" alt="ConfeiteiraFlow — tela real" width="100%"/></a><br/><b>🎂 ConfeiteiraFlow</b> — confeiteiras por encomenda<br/>Cardápio digital, pedidos, produção, caixa e estoque</td>
+<td width="50%"><a href="https://usepousadaflow.com"><img src="assets/pousadaflow.png" alt="PousadaFlow — tela real" width="100%"/></a><br/><b>🏨 PousadaFlow</b> — pousadas e hotelaria<br/>Reservas, sincronização Booking/Airbnb e reserva direta com Pix</td>
+</tr>
+</table>
+
+> Números do ecossistema: **~9.200 testes** em **1.508 arquivos** · **deploy 408** · produtos atendendo clientes reais.
+
+## `04 // SEGURANÇA DE IA — Advog.IA`
+
+Copiloto jurídico com RAG sobre os autos (citação por folhas) e jurisprudência via LexML. Minha frente é a camada de confiança: **anti-prompt-injection em PDF, anonimização de dados pessoais (LGPD) e avaliação de groundedness** antes de qualquer promessa de número.
+
+## `05 // ATIVIDADE`
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/DEVELOPER_HISTORY-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/><br/>
-
-<p>
-Projetos que fizeram parte da minha evolução no desenvolvimento de software.
-</p>
-
-<br/>
-
-<a href="https://github.com/idarlandias/AGROMIND.AI">
-  <img src="https://img.shields.io/badge/AGROMIND.AI-0D1117?style=for-the-badge&logo=python&logoColor=22C55E" />
-</a>
-
-<a href="https://github.com/idarlandias/-Assistente-Pessoal---Telegram-Bot">
-  <img src="https://img.shields.io/badge/Assistente_Pessoal-0D1117?style=for-the-badge&logo=telegram&logoColor=4ADE80" />
-</a>
-
-<a href="https://github.com/idarlandias/Trabalho_Final_PIVC">
-  <img src="https://img.shields.io/badge/Trabalho_Final_PIVC-0D1117?style=for-the-badge&logo=opencv&logoColor=86EFAC" />
-</a>
-
-<br/><br/>
-
-<code>ARCHIVE STATUS > PART OF THE JOURNEY ✓</code>
-
+<img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&theme=transparent&title_color=22C55E&icon_color=22C55E&text_color=9CA3AF&hide_border=true" height="150" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=idarlandias&theme=transparent&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&hide_border=true" height="150" />
 </div>
 
-## `06 // SYSTEM_METRICS`
+## `06 // ARQUIVO`
+
+Projetos que fizeram parte da minha evolução: [AGROMIND.AI](https://github.com/idarlandias/AGROMIND.AI) · [Assistente Pessoal — Telegram Bot](https://github.com/idarlandias/-Assistente-Pessoal---Telegram-Bot) · [Trabalho Final PIVC](https://github.com/idarlandias/Trabalho_Final_PIVC)
 
 <div align="center">
-
-<img src="https://img.shields.io/github/followers/idarlandias?style=for-the-badge&labelColor=0D1117&color=22C55E&logo=github" />
-<img src="https://img.shields.io/github/stars/idarlandias?style=for-the-badge&labelColor=0D1117&color=4ADE80&logo=github" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fidarlandias&label=PUBLIC%20REPOS&query=public_repos&style=for-the-badge&labelColor=0D1117&color=86EFAC&logo=github" />
-
-</div>
-
-## `07 // CONTRIBUTION_MATRIX`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CONTRIBUTION_SYSTEM-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/><br/>
-
-<code>COMMITS > BUILDING CONSISTENTLY</code>
-
-<br/><br/>
-
-<code>FOCUS > BACKEND • AUTOMATION • AI TOOLS</code>
-
-<br/><br/>
-
-<code>STATUS > ACTIVE DEVELOPMENT MODE ✓</code>
-
-</div>
-
-## `08 // CONNECT`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LET'S_CONNECT-22C55E?style=for-the-badge&labelColor=0D1117" />
-
-<br/><br/>
-
-<a href="https://github.com/idarlandias">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=BBF7D0" />
-</a>
-
-<br/><br/>
 
 <code>@idarlandias // BUILDING • SHIPPING • ITERATING</code>
 
-<br/><br/>
-
-### `Thanks for visiting the FLOW SYSTEM.`
-
-<code>CONNECTION STATUS > OPEN ✓</code>
+### `Code. Ship. Iterate.`
 
 </div>
