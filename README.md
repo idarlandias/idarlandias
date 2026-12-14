@@ -68,6 +68,14 @@ Copiloto jurídico com RAG sobre os autos (citação por folhas) e jurisprudênc
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=idarlandias&theme=transparent&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&hide_border=true" height="150" />
 </div>
 
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idarlandias/idarlandias/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idarlandias/idarlandias/output/github-contribution-grid-snake.svg" />
+<img alt="Cobrinha de contribuições" src="https://raw.githubusercontent.com/idarlandias/idarlandias/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
 ## `06 // ARQUIVO`
 
 Projetos que fizeram parte da minha evolução: [AGROMIND.AI](https://github.com/idarlandias/AGROMIND.AI) · [Assistente Pessoal — Telegram Bot](https://github.com/idarlandias/-Assistente-Pessoal---Telegram-Bot) · [Trabalho Final PIVC](https://github.com/idarlandias/Trabalho_Final_PIVC)
