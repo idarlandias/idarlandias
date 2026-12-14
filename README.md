@@ -70,7 +70,7 @@ Desenvolvedor **Python & IA** e **Fullstack SaaS**, com 10 anos em suporte e inf
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/idarlandias/Tutory-Flow"><img src="assets/tutory.png" alt="Tutory-Flow — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/Tutory-Flow">Tutory-Flow</a></b><br/>Planejamento de estudos para concurso com IA</td>
-<td width="50%"><b><a href="https://github.com/idarlandias/gov-legal-assistant-rag">gov-legal-assistant-rag</a></b><br/>Assistente jurídico com RAG em Python</td>
+<td width="50%"><a href="https://github.com/idarlandias/gov-legal-assistant-rag"><img src="assets/registral.png" alt="Assistente Registral CE — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/gov-legal-assistant-rag">gov-legal-assistant-rag</a></b><br/>Assistente Registral CE — RAG sobre normas do serviço notarial e registral do Ceará, Residência SiDi</td>
 </tr>
 </table>
 
