@@ -57,11 +57,28 @@ Desenvolvedor **Python & IA** e **Fullstack SaaS**, com 10 anos em suporte e inf
 
 > Números do ecossistema: **~9.200 testes** em **1.508 arquivos** · **deploy 408** · produtos atendendo clientes reais.
 
-## `04 // SEGURANÇA DE IA — Advog.IA`
+## `04 // PROJETOS EM DESTAQUE`
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/idarlandias/barflow-os-showcase"><img src="assets/barflow.png" alt="BarFlow OS — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/barflow-os-showcase">barflow-os-showcase</a></b><br/>Sistema de gestão para bares e restaurantes, WhatsApp e criptografia</td>
+<td width="50%"><a href="https://github.com/idarlandias/flow-ecosystem"><img src="assets/beautyflow.png" alt="Flow Ecosystem — tela real do BeautyFlow" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/flow-ecosystem">flow-ecosystem</a></b><br/>Plataforma SaaS multi-tenant: BarFlow, BeautyFlow e ConfeiteiraFlow</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/idarlandias/advogia-seguranca"><img src="assets/advogia.png" alt="Advog.IA Segurança — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/advogia-seguranca">advogia-seguranca</a></b><br/>AI Security Engineer: guardrails, PII/LGPD e groundedness</td>
+<td width="50%"><a href="https://github.com/idarlandias/jobspark-showcase"><img src="assets/jobspark.png" alt="JobSpark — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/jobspark-showcase">jobspark-showcase</a></b><br/>Recrutamento com IA explicável</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/idarlandias/Tutory-Flow"><img src="assets/tutory.png" alt="Tutory-Flow — tela real" width="100%"/></a><br/><b><a href="https://github.com/idarlandias/Tutory-Flow">Tutory-Flow</a></b><br/>Planejamento de estudos para concurso com IA</td>
+<td width="50%"><b><a href="https://github.com/idarlandias/gov-legal-assistant-rag">gov-legal-assistant-rag</a></b><br/>Assistente jurídico com RAG em Python</td>
+</tr>
+</table>
+
+## `05 // SEGURANÇA DE IA — Advog.IA`
 
 Copiloto jurídico com RAG sobre os autos (citação por folhas) e jurisprudência via LexML. Minha frente é a camada de confiança: **anti-prompt-injection em PDF, anonimização de dados pessoais (LGPD) e avaliação de groundedness** antes de qualquer promessa de número.
 
-## `05 // ATIVIDADE`
+## `06 // ATIVIDADE`
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=idarlandias&show_icons=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&border_color=22C55E" height="200" />
@@ -78,7 +95,7 @@ Copiloto jurídico com RAG sobre os autos (citação por folhas) e jurisprudênc
 </picture>
 </div>
 
-## `06 // ARQUIVO`
+## `07 // ARQUIVO`
 
 Projetos que fizeram parte da minha evolução: [AGROMIND.AI](https://github.com/idarlandias/AGROMIND.AI) · [Assistente Pessoal — Telegram Bot](https://github.com/idarlandias/-Assistente-Pessoal---Telegram-Bot) · [Trabalho Final PIVC](https://github.com/idarlandias/Trabalho_Final_PIVC)
 
